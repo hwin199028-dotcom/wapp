@@ -1,0 +1,59 @@
+﻿@page
+@model wapp.Pages.CoursesModel
+@{
+    ViewData["Title"] = "Courses";
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="site-header">
+        <h1>My Course Pages</h1>
+        <p>This page practises HTML tables and consistent navigation.</p>
+    </header>
+    <nav class="site-nav">
+        <a href="/">Home</a>
+        <a href="/Profile">Profile</a>
+        <a href="/Courses">Courses</a>
+        <a href="/Contact">Contact</a>
+    </nav>
+    <main class="page-container">
+        <section class="content-card">
+            <h2>Current Modules</h2>
+            <table class="module-table">
+                <tr>
+                    <th>Module Code</th>
+                    <th>Module Name</th>
+                    <th>Main Focus</th>
+                </tr>
+                <tr>
+                    <td>CT050-3-2-WAPP</td>
+                    <td>Web Applications</td>
+                    <td>ASP.NET Core Razor Pages</td>
+                </tr>
+                <tr>
+                    <td>HTML-CSS</td>
+                    <td>Front-End Basics</td>
+                    <td>Page structure and styling</td>
+                </tr>
+            </table>
+        </section>
+        <section class="content-card">
+            <h2>What I will practise this week</h2>
+            <ol>
+                <li>Create new Razor Pages</li>
+                <li>Add navigation links</li>
+                <li>Use a CSS file for styling</li>
+            </ol>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 My WAPP Website</p>
+    </footer>
+</body>
+</html>

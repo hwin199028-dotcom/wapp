@@ -1,0 +1,167 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+.navbar-light .navbar-brand:focus-visible, .navbar-light .navbar-nav .nav-link:focus-visible {
+  outline: 2px solid #212529;
+  outline-offset: 2px;
+  border-radius: 2px;
+  box-shadow: none;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+.site-header {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.site-header h1 {
+    margin-bottom: 8px;
+}
+
+.site-nav {
+    background-color: #333;
+    text-align: center;
+    padding: 12px;
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+}
+
+.page-container {
+    width: 82%;
+    margin: 30px auto;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.hero-card,
+.content-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.hero-card {
+    border-left: 6px solid #1f4e79;
+}
+
+.content-card h2 {
+    color: #1f4e79;
+}
+
+.module-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.module-table th,
+.module-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.module-table th {
+    background-color: #eaf3fb;
+}
+
+.site-footer {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Home page styling */
+.home-hero {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.home-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.home-hero a {
+    color: #ffd966;
+}
+
+.home-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.home-btn {
+    background-color: white;
+    color: #1f4e79;
+    border: 2px solid #1f4e79;
+    border-radius: 8px;
+    padding: 12px 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.home-btn:hover {
+    background-color: #1f4e79;
+    color: white;
+}
+
+
